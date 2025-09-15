@@ -1,0 +1,11 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="MoviesSuiteTest">
+    <test name="LoginPageandHomePageandHeaderPageTest" >
+        <classes>
+            <class name="pages.LoginPageTest" />
+            <class name="pages.HomePageTest" />
+            <class name="pages.HeaderSectionTest" />
+            <class name="pages.PopularPageTest"/>
+        </classes>
+    </test>
+</suite>
